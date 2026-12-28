@@ -19,8 +19,9 @@ jobs:
           go-version: ${{ matrix.go }}
           cache: false
       - name: Formatting
-        run: test -z "$(gofmt -l engine cmd)"
+        run: test -z "$(gofmt -l engine cmd examples)"
       - run: go vet ./...
       - run: go test -race -cover ./...
       - run: go build ./...
       - run: go run ./cmd/agentdelta demo
+      - run: go run ./examples/report

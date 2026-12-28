@@ -1,0 +1,23 @@
+name: Bug report
+description: Report incorrect execution, invalidation, or result acceptance
+title: "[Bug]: "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Commit or version
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include a small task graph, requirement patch, and order of worker events. Remove any secrets.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true

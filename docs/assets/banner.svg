@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">AgentDelta — Change the goal, not the entire execution</title>
+  <desc id="desc">A branching task graph with unchanged tasks in teal and revised tasks in amber.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#0D1726"/><stop offset="1" stop-color="#17283B"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9EBCD1" stroke-opacity=".065"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1278" height="358" rx="19" fill="url(#bg)" stroke="#31465A"/>
+  <rect x="1" y="1" width="1278" height="358" rx="19" fill="url(#grid)"/>
+  <g transform="translate(60 50)">
+    <path d="M32 0 64 58H0Z" fill="none" stroke="#60D6BD" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M32 24 48 52H16Z" fill="#60D6BD"/>
+    <circle cx="64" cy="58" r="6" fill="#F9BA68"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="60" y="186" font-size="66" font-weight="700" fill="#F3F7FA" letter-spacing="-2">Agent<tspan fill="#60D6BD">Delta</tspan></text>
+    <text x="63" y="235" font-size="25" fill="#C5D6E4">Change the goal, not the entire execution.</text>
+    <text x="63" y="287" font-size="16" fill="#90A7BA" letter-spacing="2">REVISION-AWARE AGENT EXECUTION  /  GO</text>
+  </g>
+  <g transform="translate(767 40)" fill="none" stroke-linecap="round" stroke-width="3">
+    <path d="M20 140H93L165 68H241M93 140l72 72h76M241 68l94 72M241 212l94-72" stroke="#577B87"/>
+    <path d="M165 212h76l94-72" stroke="#F9BA68" stroke-dasharray="7 7"/>
+    <g fill="#183B40" stroke="#60D6BD"><circle cx="20" cy="140" r="16"/><circle cx="93" cy="140" r="16"/><circle cx="165" cy="68" r="16"/><circle cx="241" cy="68" r="16"/></g>
+    <g fill="#463A2C" stroke="#F9BA68"><circle cx="165" cy="212" r="16"/><circle cx="241" cy="212" r="16"/><circle cx="335" cy="140" r="22"/></g>
+    <g stroke="#60D6BD" stroke-width="2.5"><path d="m13 140 5 5 9-10m59 5 5 5 9-10m58-72 5 5 9-10m60 5 5 5 9-10"/></g>
+    <g stroke="#F9BA68" stroke-width="2.5"><path d="M158 212h14m-7-7v14m69-7h14m-7-7v14m87-72h14m-7-7v14"/></g>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="15" stroke="none"><text x="140" y="36" fill="#60D6BD">PRESERVED</text><text x="140" y="257" fill="#F9BA68">RECOMPUTED</text></g>
+  </g>
+</svg>

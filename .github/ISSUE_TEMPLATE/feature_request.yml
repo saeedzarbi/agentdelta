@@ -1,0 +1,17 @@
+name: Feature request
+description: Propose a workflow capability or integration
+title: "[Feature]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Workflow problem
+      description: What breaks or wastes work today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior and trade-offs
+    validations:
+      required: true
